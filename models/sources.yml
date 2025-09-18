@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: demo
+    database: demo
+    schema: demo_schema
+    tables:
+      - name: weather
+
+  - name: bikes
+    database: citybikes
+    schema: citybikes_data
+    tables:
+      - name: citybike_table
